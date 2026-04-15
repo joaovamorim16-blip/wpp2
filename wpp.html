@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto - Educação Inclusiva</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #444918;
+  --light: #f7f9fa;
+  --text: #222;
+  --gray: #777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background:#fdf6e0;
+  color: var(--text);
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background:var(--primary);
+  padding: 15px 60px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 600;
+  color: var(--light);
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--light);
+}
+
+.main {
+  max-width: 1100px;
+  margin: 100px auto 60px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.top-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.content h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.meta {
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.content p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+
+.bloco {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 30px 0;
+  align-items: center;
+}
+
+.bloco img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.lista li {
+  margin-bottom: 10px;
+}
+
+.sidebar {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.info {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.botao {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.galeria {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+  gap: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.voltar {
+  display: inline-block;
+  margin-top: 50px;
+  font-size: 2px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+footer {
+  background: #444918;
+  color: #aaa;
+  text-align: center;
+  padding: 30px;
+}
+
+@media(max-width:900px){
+  .main{
+    grid-template-columns:1fr;
+  }
+
+  .bloco{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Inclui+</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="projetos.html">Projetos</a>
+  </nav>
+</header>
+
+<div class="main">
+
+  <div class="content">
+
+    <img class="top-img" src="https://i.pinimg.com/1200x/17/eb/30/17eb301da3368e093f7e50472c3c8147.jpg">
+
+    <h1>Educação Inclusiva</h1>
+    <div class="meta">Categoria: Educação • Iniciado em 2024</div>
+
+    <p>
+      O projeto Educação Inclusiva busca garantir acesso igualitário à educação,
+      promovendo inclusão para pessoas com deficiência através de tecnologia,
+      capacitação e adaptação de conteúdo.
+    </p>
+
+    <div class="bloco">
+      <img src="https://i.pinimg.com/736x/ed/4c/9a/ed4c9a2e1cbd0f9d7d0c2d2fa7e5e2c2.jpg">
+      <p>
+        Trabalhamos diretamente com escolas e educadores, criando soluções práticas
+        para tornar o ensino mais acessível e inclusivo.
+      </p>
+    </div>
+
+    <h3>Objetivos</h3>
+    <ul class="lista">
+      <li>✔️ Inclusão educacional para todos</li>
+      <li>✔️ Formação de professores</li>
+      <li>✔️ Acesso a tecnologia assistiva</li>
+    </ul>
+
+    <div class="bloco">
+      <p>
+        Nosso foco também está na inclusão digital, garantindo que todos tenham acesso
+        às ferramentas necessárias para aprendizado moderno.
+      </p>
+      <img src="https://i.pinimg.com/736x/aa/7c/2e/aa7c2e9b2c77e0d65f4c52b4cb59c42d.jpg">
+    </div>
+
+    <h3>Resultados</h3>
+    <p>
+      Mais de 500 alunos já foram impactados diretamente, com melhorias no acesso à educação
+      e desenvolvimento pessoal.
+    </p>
+
+    <div class="galeria">
+      <img src="https://i.pinimg.com/736x/ed/4c/9a/ed4c9a2e1cbd0f9d7d0c2d2fa7e5e2c2.jpg">
+      <img src="https://i.pinimg.com/736x/aa/7c/2e/aa7c2e9b2c77e0d65f4c52b4cb59c42d.jpg">
+      <img src="https://i.pinimg.com/736x/5d/84/42/5d8442e0f1f4c02bde5e1d36d53f9c53.jpg">
+    </div>
+
+    <a href="projetos.html" class="voltar">← Voltar para projetos</a>
+  </div>
+
+
+
+</div>
+
+<footer>
+  © 2026 Instituto Inclusão — Todos os direitos reservados
+</footer>
+
+</body>
+</html>
+
+
